@@ -1,6 +1,4 @@
-Welcome to the BlokTech wiki!
-
-# Welcome to the matching_application wiki!
+Welcome to the matching_application wiki!
 
 ## Week 1
 
