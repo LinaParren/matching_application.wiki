@@ -29,6 +29,7 @@ De doelgroep waar ik op ga focussen is jongeren tussen de 18 en 25 jaar. Ik star
 Code van de tutorial week 1 
 TGluYVBhcnJlbgo=
 
+***
 
 ## Week 2
 
