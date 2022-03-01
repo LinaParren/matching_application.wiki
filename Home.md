@@ -28,3 +28,19 @@ De doelgroep waar ik op ga focussen is jongeren tussen de 18 en 25 jaar. Ik star
 ### Opdrachten
 Code van de tutorial week 1 
 TGluYVBhcnJlbgo=
+
+
+## Week 2
+
+### Onderzoek naar template engines
+
+#### Pug
+Er staat een korte beschrijving ter uitleg over de template, deze is duidelijk. Er staat bij dat het werkt met Javascript voor Node.js. Er wordt ook een voorbeeld gegeven van hoe het eruit ziet in de terminal, het is overzichtelijk. Dit lijkt me dus een fijne template om mee te werken.
+
+#### HAML
+Ook hier staat bij dat het werkt met Javascript voor Node.js. Er wordt echter al aangegeven dat Pug wellicht beter is in gebruik. Deze template valt dus al af.
+
+#### EJS
+Bij deze template staat niet echt uitleg dus ik weet niet helemaal waar ik aan toe ben.
+
+Ik ga dus werken met Pug. Deze lijkt het beste naar voren te komen van de bovengenoemde templates.
