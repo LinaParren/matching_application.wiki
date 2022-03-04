@@ -48,3 +48,13 @@ Bij deze template staat niet echt uitleg dus ik weet niet helemaal waar ik aan t
 In de les is deze template engine genoemd. Bij navraag aan de studenten om me heen, heeft iedereen deze template engine gedownload. 
 
 Ik ga zelf dus ook met deze versie werken. Zo kan ik makkelijk vragen stellen aan de studenten om me heen als ik (of iemand anders) vastloop.
+
+### Begin aan de app
+Ik ben begonnen aan de basis van de app. Dit houdt in dat ik de eerste pagina gemaakt heb met html en css. Zo krijg ik al en beeld van hoe mijn app eruit komt te zien.
+
+***
+
+## Week 3
+
+### App opnieuw gemaakt
+In week 2 heb ik gezegd dat ik begonnen ben aan de app, aan de hand van html en css. Gedurende de les van Backend Development 
