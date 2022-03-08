@@ -25,11 +25,18 @@ De doelgroep waar ik op ga focussen is jongeren tussen de 18 en 25 jaar. Ik star
 * Notities > feedback kunnen noteren
 * Groepssessie (weet nog niet helemaal wat ik hiermee wil)
 
-### Opdrachten
+
+***
+
+
+### Opdracht
 Code van de tutorial week 1 
 TGluYVBhcnJlbgo=
 
 ***
+
+***
+
 
 ## Week 2
 
@@ -49,10 +56,17 @@ In de les is deze template engine genoemd. Bij navraag aan de studenten om me he
 
 Ik ga zelf dus ook met deze versie werken. Zo kan ik makkelijk vragen stellen aan de studenten om me heen als ik (of iemand anders) vastloop.
 
+
+***
+
+
 ### Begin aan de app
 Ik ben begonnen aan de basis van de app. Dit houdt in dat ik de eerste pagina gemaakt heb met html en css. Zo krijg ik al en beeld van hoe mijn app eruit komt te zien.
 
 ***
+
+***
+
 
 ## Week 3
 
