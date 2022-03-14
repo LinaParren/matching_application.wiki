@@ -10,5 +10,5 @@ De app heeft een standaard lettertype. Ik heb hiervoor gekozen, zodat de tekst d
 
 
 ![Getting Started](logo_wiki.png)
-![Getting Started](kleur.png)
+![Getting Started](kleur.png =100x100)
 
