@@ -5,6 +5,10 @@ De app bestaat uit de basiskleuren zwart en wit, met daarbij een kleur ter vormg
 
 ## Lettertype
 De app heeft een standaard lettertype. Ik heb hiervoor gekozen, zodat de tekst duidelijk leesbaar is. Zo is de app toegankelijk voor iedereen. Het logo heeft wel een ander lettertype, een sierlijker lettertype. Dit heb ik gedaan om de app wel nog een leuke toevoeging te geven. Een logo in een standaard lettertype is ook maar zo saai. 
-![Getting Started](logo_wiki.png)
 
 ## Knoppen
+
+
+![Getting Started](logo_wiki.png)
+![Getting Started](kleur.png)
+
