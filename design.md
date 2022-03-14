@@ -9,7 +9,6 @@ De app heeft een standaard lettertype. Ik heb hiervoor gekozen, zodat de tekst d
 ## Knoppen
 
 
-![Getting Started](logo_wiki.png)
-![Getting Started](kleur.png)
+<img src="logo_wiki.png" width="100">
 <img src="kleur.png" width="100" height="100" />
 
