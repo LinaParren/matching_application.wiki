@@ -9,5 +9,5 @@ De job stories zijn als volgt:
 * Tijdens het stappen, wil ik ergens kunnen noteren hoe ik het vind, zodat ik voor een andere keer weet of dat café leuk was.
 * Voordat ik op stap ga, wil ik een lijstje hebben van wat je kan drinken in het café, zodat ik weet wat ze hebben.
 
-Uiteindelijk ben ik gaan werken met een job story als prioriteit. Ik heb gekozen om te gaan werken met onderstaande job story.
+Uiteindelijk ben ik gaan werken met één job story als prioriteit. Ik heb gekozen om te gaan werken met onderstaande job story.
 * Wanneer ik op stap ga, wil ik een café bezoeken dat bij mij past, zodat ik kan genieten van de avond.
