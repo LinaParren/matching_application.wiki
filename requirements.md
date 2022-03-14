@@ -7,4 +7,3 @@
 * Menu van café
 * Gemiddelde prijs > overzicht
 * Notities > feedback kunnen noteren
-* Groepssessie (weet nog niet helemaal wat ik hiermee wil)
