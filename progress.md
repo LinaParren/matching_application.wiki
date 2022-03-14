@@ -1,5 +1,9 @@
 # Progress
 
+## Week 1
+Deze week heb ik een opdracht gemaakt, een tutorial. Als je deze opdracht compleet voltooid hebt, krijg je een code. Dit is deze code:
+TGluYVBhcnJlbgo=
+
 ## Week 2
 
 ### Begin aan de app
