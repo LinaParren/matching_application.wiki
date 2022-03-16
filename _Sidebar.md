@@ -2,8 +2,9 @@
 * [Ideas & Concept](https://github.com/LinaParren/matching_application/wiki/concept)
 * [Job Stories](https://github.com/LinaParren/matching_application/wiki/story)
 * [Requirements](https://github.com/LinaParren/matching_application/wiki/requirements)
-* [Interface](https://github.com/LinaParren/matching_application/wiki/interface)
 * [Design & Styling](https://github.com/LinaParren/matching_application/wiki/design)
+* [Wireframes](https://github.com/LinaParren/matching_application/wiki/wireframes)
+* [Interface](https://github.com/LinaParren/matching_application/wiki/interface)
 
 ## Configuration
 * [Version Control](https://github.com/LinaParren/matching_application/wiki/git)
