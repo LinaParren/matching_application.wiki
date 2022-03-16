@@ -46,7 +46,7 @@ Het is me gelukt om via Mongoose mijn database te koppelen aan mijn code. Ieder 
 Aan het begin van deze week kreeg ik helaas errors op Heroku. Ik snapte de error zelf niet en heb dan ook heel lang moeten zoeken om het te begrijpen. Toen dit niet lukte heb ik aan mijn medestudenten om hulp gevraagd. Ook zij hadden moeite met begrijpen wat er fout ging. Uiteindelijk is het ons halverwege de week gelukt om Heroku weer werkend te krijgen. 
 
 
-## Reflectie
+# Reflectie
 Al met al vond ik dit een zeer leuk, maar toch ook heel lastig project. Er kwamen heel veel nieuwe dingen op me af en ik vond het lastig om dit allemaal te verwerken. Zo vond ik het lastig om alle nieuwe informatie te snappen, omdat het toch op een best rap tempo werd uitgelegd. Dit neemt echter niet weg van het feit dat ik het heel interressant vond wat ik de afgelopen weken geleerd heb. Dit gaf me dan ook energie om weer met volle moed naar elke les te komen en om ervoor te gaan. 
 
 Dat ik het heel lastig vond heb ik goed gemerkt. Er waren heel veel dingen die ik niet snapte en waar ik dan ook lang voor op Google heb moeten zoeken om tot een antwoord te komen. Verder heb ik heel vaak de hulp moten vragen van mijn medestudenten. Deze hielpen me gelukkig met plezier en legden ook uit hoe iets werkt of waarom iets fout ging. Ik ben dan ook heel blij met de steun die ik van hun heb gekregen!
