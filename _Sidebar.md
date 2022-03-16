@@ -16,10 +16,10 @@
 * [Templating engine](https://github.com/LinaParren/matching_application/wiki/templating)
 * [Database structure](https://github.com/LinaParren/matching_application/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/LinaParren/matching_application/wiki/javascript)
+* [Progressive Enhancement](https://github.com/LinaParren/matching_application/wiki/javascript)
 * [Component](https://github.com/LinaParren/matching_application/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/LinaParren/matching_application/wiki/feedback)
+<!-- * [Feedback](https://github.com/LinaParren/matching_application/wiki/feedback) -->
 * [Progress](https://github.com/LinaParren/matching_application/wiki/progress)
 * [Resources](https://github.com/LinaParren/matching_application/wiki/resources)

@@ -10,11 +10,11 @@ De app heeft een standaard lettertype. Ik heb hiervoor gekozen, zodat de tekst d
 
 ## Knoppen in het navigatiemenu
 De app heeft verschillende knoppen in een navigatiemenu, die de gebruiker doorsturen naar een andere pagina. Deze knoppen hebben de kleur die hierboven genoemd is. Op die manier passen ze goed in de vormgeving van de app. Verder hebben de knoppen een kleur zodat ze iets meer opvallen. Dit maakt het voor de gebruiker duidelijker waar hij/zij moet klikken. <br>
-FOTO TOEVOEGEN VAN DE FOOTER
+<img src="footer.png" width="200">
 
 ## Knoppen in de body
 De app heeft een aantal knoppen die de gebruiker doorsturen naar een andere pagina. Deze worden vooral toegepast bij het inloggen en het aanmaken van een account. Deze knoppen hebben de kleur die hierboven genoemd is. Om de tekst in de knop duidelijk te maken, heeft deze een witte kleur. Dit ziet beter uit dan zwarte tekst op een bruine knop. <br>
-FOTO TOEVOEGEN VAN DE KNOPPEN
+<img src="knoppen.png" width="200">
 
 
 
