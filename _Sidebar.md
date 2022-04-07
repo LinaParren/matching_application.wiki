@@ -7,7 +7,7 @@
 * [Interface](https://github.com/LinaParren/matching_application/wiki/interface)
 
 ## Configuration
-* [Version Control](https://github.com/LinaParren/matching_application/wiki/version-control)
+* [Version Control](https://github.com/LinaParren/matching_application/wiki/control)
 * [Text Editor](https://github.com/LinaParren/matching_application/wiki/editor)
 * [Command Line](https://github.com/LinaParren/matching_application/wiki/cli)
 * [Coding standards](https://github.com/LinaParren/matching_application/wiki/standards)
